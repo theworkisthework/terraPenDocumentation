@@ -10,6 +10,8 @@ machine yourself.
 |---|---|
 | [terraPen-mechanical-design-files](https://github.com/theworkisthework/terraPen-mechanical-design-files) | 3D files and bill of materials for the A2 coreXY plotter |
 
+Building your own? Start with [Build your own](buildYourOwn.md).
+
 ## Electronics
 
 | Repository | What's in it |

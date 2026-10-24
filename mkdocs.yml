@@ -123,6 +123,10 @@ nav:
   - Looking after it:
       - Maintenance: maintenance.md
       - Transport and storage: transport.md
+  - Build your own:
+      - Overview: buildYourOwn.md
+      - Bill of materials: buildBillOfMaterials.md
+      - Cables and wiring: buildCables.md
   - Help:
       - Troubleshooting: troubleshooting.md
       - Getting support: support.md

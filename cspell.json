@@ -50,7 +50,26 @@
         "offcuts",
         "dialog",
         "weeding",
-        "Roland"
+        "Roland",
+        "Ooznest",
+        "Allfix",
+        "Dibond",
+        "Pololu",
+        "NEMA",
+        "endstop",
+        "endstops",
+        "Endstop",
+        "standoff",
+        "Nyloc",
+        "Screwfix",
+        "Wurth",
+        "Essentra",
+        "Hakko",
+        "Virtjoule",
+        "Jugetek",
+        "IWISS",
+        "Waveshare",
+        "Wera"
     ],
     // flagWords - list of words to be always considered incorrect
     // This is useful for offensive words and common spelling errors.
