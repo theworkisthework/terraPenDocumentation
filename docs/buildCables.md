@@ -15,6 +15,8 @@ connector onto each core. This page gives the length and the connectors for each
 | **Z motor** | 4 single cores, Alpha Wire 3049 BK001, 26 AWG | 2100 mm | Female JST SM | White JST PH 2.0 **4-way**, pins 1 to 4 |
 | **X endstop** | 3 single cores, Alpha Wire 3049 BK001, 26 AWG | 2100 mm | Female JST SM | JST PH 2.0 **3-way** |
 | **Y endstop** | 3-core PVC, 26 AWG | 920 mm | Female JST SM | JST PH 2.0 **3-way** |
+| **Z add-on I2C link** | 6 single cores, 26 AWG | about 100 mm (TBC) | JST PH 2.0 **6-way** (Z add-on) | JST PH 2.0 **6-way** (J16) |
+| **Z add-on SPI link** | 8 single cores, 26 AWG | about 100 mm (TBC) | JST PH 2.0 **8-way** (Z add-on) | JST PH 2.0 **8-way** (J6) |
 
 The Y endstop lead is the same length as the X motor lead because the two sit next to
 each other. The X endstop lead is the same length as the Z motor lead.
@@ -85,12 +87,46 @@ Both endstops are optical modules with a male JST SM connector. The leads use th
   from single cores.
 - **Y endstop:** 3-core PVC cable, **920 mm**.
 
+### Endstop pinout
+
+The endstop leads are **not** wired straight through: one core crosses over. At the
+controller the signal is on the middle pin, but on the endstop module GND is in the middle.
+
+| Controller end (JST PH 3-way, J5 / J19) | Signal | Endstop end (female JST SM 3-way) |
+|---|---|---|
+| Pin 1 | 3V3 → VCC | Pin 3 (VCC) |
+| Pin 2 | Limit signal → SIG | Pin 1 (SIG) |
+| Pin 3 | GND → GND | Pin 2 (GND) |
+
+The module is marked **VCC, GND, SIG** along its edge. Wire by the signal names: the
+controller's middle pin must land on the module's **SIG** pin, and the controller's GND
+pin on the module's middle (**GND**) pin.
+
 !!! danger "Check the polarity"
-    The wire order at the controller header must match the pin order on the endstop
-    module. The module is marked **SIG, GND, VCC**. A lead wired the wrong way round can
-    damage the board or the endstop, so check the pin order at both ends before powering
-    on. The limit switch connectors are **J5 for X** and **J19 for Y** — see the
-    [controller pinout](hardware.md#controller-pinout).
+    A lead wired straight through puts the limit signal onto GND, and the wrong way round
+    can damage the board or the endstop. Check every lead against the table above with a
+    multimeter before powering on. The limit switch connectors are **J5 for X** and
+    **J19 for Y** — see the [controller pinout](hardware.md#controller-pinout).
+
+## Z add-on links
+
+If you fit the Z-axis add-on, two short leads join it to the controller's aux ports. Both
+are JST PH 2.0 at each end.
+
+| Lead | Controller port | Cores | Length |
+|---|---|---|---|
+| **I2C link** | J16, Aux Port (I2C): Vin, 3V3, 5V, GND, SCL, SDA | 6 | about 100 mm (TBC) |
+| **SPI link** | J6, Aux Port (SPI): Vin, 3V3, 5V, GND, MOSI, MISO, SCK, CS_AUX | 8 | about 100 mm (TBC) |
+
+Each lead is wired **pin 1 to pin 1**, so no cores cross. When the lead lies flat, one
+connector is face up and the other face down.
+
+If you start from a short pre-wired JST PH lead, it will usually be the other way round
+(pin 1 to the last pin). Ease the housing off one end without damaging the crimps, turn
+it over, and push the contacts back in, so that one end is upside down compared with the
+other and the cores still run straight.
 
 !!! note "To be confirmed"
-    The pin order for the controller end is still to be confirmed.
+    The pin 1 to pin 1 wiring and the 100 mm length are still to be checked on a finished
+    machine. Check a lead with a multimeter before you power on: Vin is on these ports,
+    and a reversed lead puts it on the signal pins.
