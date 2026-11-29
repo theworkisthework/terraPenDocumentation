@@ -13,8 +13,8 @@ connector onto each core. This page gives the length and the connectors for each
 | **Y motor** | 4-core PVC, 26 AWG, flexible, unshielded | 515 mm | JST PH 2.0 **6-way** | White JST PH 2.0 **4-way** |
 | **X motor** | 4-core PVC, 26 AWG, flexible, unshielded | 920 mm | JST PH 2.0 **6-way** | White JST PH 2.0 **4-way** |
 | **Z motor** | 4 single cores, Alpha Wire 3049 BK001, 26 AWG | 2100 mm | Female JST SM | White JST PH 2.0 **4-way**, pins 1 to 4 |
-| **X endstop** | 3 single cores, Alpha Wire 3049 BK001, 26 AWG | 2100 mm | Female JST SM | JST PH 2.0 **3-way** |
-| **Y endstop** | 3-core PVC, 26 AWG | 920 mm | Female JST SM | JST PH 2.0 **3-way** |
+| **X endstop** | 3 single cores, Alpha Wire 3049 BK001, 26 AWG | 2100 mm | JST XH 2.5 **3-way** | JST PH 2.0 **3-way** |
+| **Y endstop** | 3-core PVC, 26 AWG | 920 mm | JST XH 2.5 **3-way** | JST PH 2.0 **3-way** |
 | **Z add-on I2C link** | 6 single cores, 26 AWG | about 100 mm (TBC) | JST PH 2.0 **6-way** (Z add-on) | JST PH 2.0 **6-way** (J16) |
 | **Z add-on SPI link** | 8 single cores, 26 AWG | about 100 mm (TBC) | JST PH 2.0 **8-way** (Z add-on) | JST PH 2.0 **8-way** (J6) |
 
@@ -79,8 +79,8 @@ before you cut, so the coils stay paired when you match them to the tape colours
 
 ## Endstop leads
 
-Both endstops are optical modules with a male JST SM connector. The leads use the
-**female** JST SM, which plugs into the module.
+Both endstops are optical modules with a 3-pin **JST XH 2.5** header. The leads use a
+**JST XH 3-way housing** (XHP-3, with SXH-001T-P0.6 contacts), which plugs onto the module.
 
 - **X endstop:** three single cores of Alpha Wire 3049, **2100 mm**, colour-coded with
   tape as for the Z lead. It also runs through the energy chain, which is why it is made
@@ -92,7 +92,7 @@ Both endstops are optical modules with a male JST SM connector. The leads use th
 The endstop leads are **not** wired straight through: one core crosses over. At the
 controller the signal is on the middle pin, but on the endstop module GND is in the middle.
 
-| Controller end (JST PH 3-way, J5 / J19) | Signal | Endstop end (female JST SM 3-way) |
+| Controller end (JST PH 3-way, J5 / J19) | Signal | Endstop end (JST XH 3-way) |
 |---|---|---|
 | Pin 1 | 3V3 → VCC | Pin 3 (VCC) |
 | Pin 2 | Limit signal → SIG | Pin 1 (SIG) |
