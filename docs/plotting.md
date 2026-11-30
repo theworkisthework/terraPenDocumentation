@@ -27,8 +27,8 @@ machine's zero is the grid's origin — see [the bed grid and zero](bedGrid.md).
 ## Mounting your paper
 
 - Place the paper square to the machine, with its edges parallel to the X axis.
-- Hold it down with the supplied corner tabs, with tape, or — on a magnetic bed —
-  with magnets.
+- Hold it down with the supplied masking tape, or — on a magnetic bed — with
+  magnets. (Older machines shipped with corner tabs, which work the same way.)
 - Get it as flat as possible. Any lift or ripple shows up in the drawing, and 
 warped paper can catch the pen.
 
@@ -78,7 +78,7 @@ media and dense hatching are the usual culprits.
 !!! tip "Check your extents before you draw"
     Before plotting on good paper, jog the carriage — with the pen up — to each corner
     of your artwork's bounding box. This confirms the drawing fits on the stock and
-    that nothing fouls the corner tabs or magnets.
+    that nothing fouls the tape or magnets.
 
     [terraForge](terraForge.md) shows your artwork positioned on a representation of
     the bed before you send it, which makes this much easier.

@@ -108,12 +108,16 @@ nav:
       - Moving the pen carriage: movingThePenCarriage.md
       - Plotting area and paper: plotting.md
       - The bed grid and zero: bedGrid.md
+      - Bed mesh calibration: bedMesh.md
       - Starting a plot: startingAplot.md
   - Making artwork:
       - terraForge: terraForge.md
+      - plotterLens: plotterLens.md
       - Uploading files: uploadingFiles.md
       - Lightburn profiles and settings: LightburnProfilesAndSettings.md
       - Cutting vinyl: vinyl.md
+  - Add-ons:
+      - terraDial: terraDial.md
   - Older machines:
       - Solenoid pen lift: solenoid.md
   - Connecting:

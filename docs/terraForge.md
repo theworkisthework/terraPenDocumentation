@@ -31,6 +31,7 @@ The settings that matter for a terraPen:
 | **Pen type** | Match your toolhead — **stepper** on current machines. [Solenoid machines](solenoid.md) need pen commands and delays set too. |
 | **Connection** | **Wifi** or **Usb** |
 | **Host / IP** | `terrapen.local`, or the address your router assigned |
+| **Bed mesh compensation** | Calibrate once your machine is connected — see [bed mesh calibration](bedMesh.md) |
 
 !!! note "Change the host — the default is not terraPen's"
     terraForge works with any FluidNC machine, so its supplied profile uses the generic
@@ -61,6 +62,9 @@ and scale it on the bed.
 **Optimise paths** reorders the drawing with a nearest-neighbour algorithm to cut down
 the distance the pen travels between strokes. Leave it on unless you have a reason to
 preserve the original order.
+
+If you have [calibrated a bed mesh](bedMesh.md), G-code generated with compensation
+switched on follows it. Generate again after recalibrating.
 
 ## 5. Upload and plot
 

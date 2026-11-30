@@ -8,7 +8,7 @@ The terraPen is portable enough to take to workshops, schools and shows. It is a
 1. **Take the pen out** of the holder. A pen left in place can mark the bed, leak, or
    catch as the carriage moves.
 2. **Switch off** at the rear right and unplug the adaptor.
-3. **Remove the paper** and the corner tabs.
+3. **Remove the paper**, and any tape, tabs or magnets holding it.
 
 ## Lifting it
 
