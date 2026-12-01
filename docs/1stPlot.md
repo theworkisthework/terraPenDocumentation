@@ -62,6 +62,15 @@ page.
 
 That gives you a pen that draws at Z0 and lifts 5 mm clear.
 
+!!! warning "Using an oculus bung? Check the pen is centred"
+    The fingers of a new oculus bung can be stiff until they have been broken in, and
+    can hold the pen off-centre in the holder. An off-centre pen sets an offset, so
+    everything it draws lands slightly out of place, which shows most when you swap
+    pens partway through a multi-colour plot.
+
+    After fitting the pen, give it a good jiggle and wiggle in the bung until it sits
+    in the centre. Then set its height.
+
 !!! note "Solenoid machines work differently"
     If your terraPen has a [solenoid pen lift](solenoid.md), the pen has only two
     positions and the lift is set mechanically — see
