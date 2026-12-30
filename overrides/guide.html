@@ -1,0 +1,6 @@
+{#- Assembly guide pages: terraPen brand styling. Used by pages with `template: guide.html`. -#}
+{% extends "main.html" %}
+{% block styles %}
+  {{ super() }}
+  <link rel="stylesheet" href="{{ 'assets/guide.css' | url }}">
+{% endblock %}

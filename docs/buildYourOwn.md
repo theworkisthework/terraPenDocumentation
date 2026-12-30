@@ -5,8 +5,8 @@ guide for the **A2 coreXY** plotter, and it is still being written. Pages are ad
 each part of the build is documented.
 
 !!! note "Work in progress"
-    Nothing here has been completed as a full step-by-step build yet. What is here is
-    accurate, and where something is still being checked it says so.
+    The step-by-step build is here, but a first-time builder hasn't followed it all the
+    way through yet. Where something is still being checked it says so.
 
 ## What is here so far
 
@@ -14,6 +14,7 @@ each part of the build is documented.
 |---|---|
 | [Bill of materials](buildBillOfMaterials.md) | Every part, with sizes and quantities, and where to buy it |
 | [Cables and wiring](buildCables.md) | The lengths, connectors and wiring of each lead |
+| [Assembly guide](build/index.md) | The whole build, step by step, with a picture for nearly every step |
 
 ## Source files
 

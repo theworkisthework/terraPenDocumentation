@@ -1,0 +1,90 @@
+/* Assembly guide: terraPen brand playbook colours, set in Barlow, a free DIN-style typeface.
+   lime #E5F15C · coral #E83B68 · teal #66CCCC · shell green #17321B · grey #CCCCCC */
+@font-face{font-family:"Barlow TP";font-weight:300;font-display:swap;src:url(fonts/barlow-latin-300-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow TP";font-weight:400;font-display:swap;src:url(fonts/barlow-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow TP";font-weight:400;font-style:italic;font-display:swap;src:url(fonts/barlow-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"Barlow TP";font-weight:700;font-display:swap;src:url(fonts/barlow-latin-600-normal.woff2) format("woff2")}
+
+:root{--tp-lime:#E5F15C;--tp-coral:#E83B68;--tp-teal:#66CCCC;--tp-shell:#17321B;--tp-smooth:#70A080}
+body[data-md-color-primary]{
+  --md-text-font:"DIN 2014","Barlow TP",Bahnschrift,"DIN Alternate",sans-serif;
+  --md-primary-fg-color:var(--tp-lime);--md-primary-bg-color:var(--tp-shell);
+  --md-primary-bg-color--light:#17321bb3;--md-accent-fg-color:var(--tp-coral);
+}
+body[data-md-color-scheme="default"][data-md-color-primary]{
+  --md-default-fg-color:var(--tp-shell);--md-typeset-color:var(--tp-shell);
+  --md-typeset-a-color:#C2224D;--tp-head:var(--tp-coral);--tp-line:#dfe3de;--tp-soft:#f6f7f4;
+}
+body[data-md-color-scheme="slate"][data-md-color-primary]{
+  --md-default-bg-color:#10231a;--md-typeset-a-color:var(--tp-lime);--tp-head:var(--tp-lime);
+  --tp-line:#2b4433;--tp-soft:#17321B;--md-default-bg-color--light:#10231acc;
+}
+.md-header{color:var(--tp-shell)}
+.md-typeset{font-size:.84rem;line-height:1.55}
+
+/* playbook: headings in DIN Light, H1 in capitals, 35:23 against the body */
+.md-typeset h1{font-weight:300;font-size:2.1rem;line-height:1.1;letter-spacing:.01em;text-transform:uppercase;color:var(--tp-head);margin-bottom:.35em}
+.md-typeset h2{font-weight:300;font-size:1.5rem;line-height:1.2;letter-spacing:0;color:var(--tp-head);margin:2.2em 0 .7em}
+.md-typeset .tp-lead{font-size:1.12rem;line-height:1.4;font-weight:300;max-width:34em;margin:0 0 1.4em}
+
+/* steps */
+.md-typeset article>ol,.md-content__inner>ol{list-style:none;margin-left:0;padding-left:0}
+.md-content__inner>ol>li{position:relative;margin:0 0 2.1em!important;padding-left:2.9rem}
+.md-content__inner>ol>li::before{content:counter(list-item);position:absolute;left:0;top:-.22rem;width:2rem;height:2rem;border-radius:50%;
+  background:var(--tp-lime);color:var(--tp-shell);font-weight:400;font-size:1rem;line-height:2rem;text-align:center;font-variant-numeric:tabular-nums}
+.md-content__inner>ol>li>p:first-child{margin-top:0}
+.md-content__inner>ol>li ol{margin-top:.3em;list-style-type:decimal}
+
+/* pictures: always on white, so the colours mean the same in dark mode */
+.md-content__inner img:not(.twemoji img){background:#fff;border-radius:3px}
+.md-content__inner p>a>img,.md-content__inner figure>a>img{display:block;height:auto;margin:.5em 0;padding:.5rem;box-sizing:border-box;box-shadow:inset 0 0 0 1px var(--tp-line)}
+.md-typeset figure{margin:.9em 0;width:auto;max-width:100%;text-align:left;display:block}
+.md-typeset figcaption{margin:.3em 0 0;max-width:none;font-style:normal;font-size:.74rem;text-align:left}
+.md-typeset .tp-map img{margin:.2em 0}
+.tp-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:.8em 0;align-items:end}
+.tp-pair>p{display:none}
+.tp-pair figure{margin:0!important}
+.tp-pair img{width:100%;max-height:20rem;object-fit:contain}
+@media (max-width:44em){
+  .tp-pair{grid-template-columns:minmax(0,1fr)}
+  .md-content__inner>ol>li{padding-left:0;padding-top:2.5rem}
+  .md-content__inner>ol>li::before{top:0}
+  .md-typeset h1{font-size:1.7rem}.md-typeset h2{font-size:1.3rem}
+}
+
+/* boxes */
+.md-typeset .admonition{border-width:0;border-left:.2rem solid var(--tp-teal);border-radius:0;box-shadow:none;background:var(--tp-soft);font-size:.8rem}
+.md-typeset .admonition>.admonition-title{background:transparent!important;font-weight:700;padding-left:.6rem;margin-bottom:-.3rem}
+.md-typeset .admonition>.admonition-title::before{display:none}
+.md-typeset .admonition.need{border-left-color:var(--tp-shell)}
+.md-typeset .admonition.check{border-left-color:var(--tp-lime)}
+.md-typeset .admonition.warning,.md-typeset .admonition.danger{border-left-color:var(--tp-coral)}
+.md-typeset .admonition.warning>.admonition-title,.md-typeset .admonition.danger>.admonition-title{color:#C2224D}
+[data-md-color-scheme="slate"] .admonition.need{border-left-color:var(--tp-lime)!important}
+[data-md-color-scheme="slate"] .admonition.warning>.admonition-title,[data-md-color-scheme="slate"] .admonition.danger>.admonition-title{color:#ff8fab!important}
+.md-typeset table:not([class]){font-size:.76rem;border:0;border-top:1px solid var(--tp-line);border-radius:0;background:transparent}
+.md-typeset table:not([class]) th{font-weight:700;min-width:0}
+
+/* colour key */
+.tp-key{margin:.8em 0 1em}
+.tp-key>p{display:grid;grid-template-columns:1.6rem 1fr;gap:.5rem .8rem;align-items:center;max-width:26rem;margin:0}
+.tp-key .k{display:block;width:1.6rem;height:1.1rem;border:1.5px solid var(--tp-shell);border-radius:2px}
+.k.new{background:var(--tp-teal)}.k.old{background:#E6E8E6}.k.fix{background:var(--tp-coral)}.k.nut{background:var(--tp-shell)}.k.lime{background:var(--tp-lime)}.k.smo{background:var(--tp-smooth)}
+[data-md-color-scheme="slate"] .tp-key .k{border-color:#cdd8cf}
+
+/* next and back */
+.tp-next{margin-top:3em;padding-top:1.2em;border-top:1px solid var(--tp-line)}
+.tp-next p{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.8rem}
+.md-typeset .tp-go{background:var(--tp-shell);color:var(--tp-lime);padding:.6rem 1.1rem;font-size:.95rem;margin-left:auto}
+.md-typeset .tp-go:hover,.md-typeset .tp-go:focus{background:var(--tp-coral);color:#fff}
+[data-md-color-scheme="slate"] .tp-go{background:var(--tp-lime)!important;color:var(--tp-shell)!important}
+@media print{.tp-next,.md-content__inner a.headerlink{display:none}.md-content__inner>ol>li{break-inside:avoid}}
+.md-typeset .need td:nth-child(3),.md-typeset .need td:nth-child(2){white-space:nowrap}
+.md-content__inner>ol{margin-left:0!important}
+/* the PDF of the whole site: let long pages run over instead of being cut at one sheet */
+@media print{
+  .md-container,.md-main,.md-main__inner,.md-content{display:block!important;height:auto!important;min-height:0!important;overflow:visible!important}
+  .md-skip,.md-sidebar{display:none!important}
+}
+.md-typeset .admonition.note{border-left-color:var(--tp-teal)}
+@media (max-width:44em){.md-typeset .need table:not([class]) th,.md-typeset .need table:not([class]) td{padding:.55em .5em}}

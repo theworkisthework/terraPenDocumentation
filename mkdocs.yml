@@ -6,6 +6,7 @@ site_dir: public
 site_url: !ENV [SITE_URL, 'http://localhost:8000']
 theme: 
   name: material
+  custom_dir: overrides
   logo: img/TP-Logo-web-ad.svg
   favicon: img/favicon.ico
   palette:
@@ -66,6 +67,7 @@ plugins:
         - trimmer
 markdown_extensions:
   - attr_list
+  - md_in_html
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
@@ -131,6 +133,25 @@ nav:
       - Overview: buildYourOwn.md
       - Bill of materials: buildBillOfMaterials.md
       - Cables and wiring: buildCables.md
+      - Assembly guide:
+          - Start here: build/index.md
+          - Get ready: build/get-ready.md
+          - Tap and insert: build/tap-and-insert.md
+          - Load the nuts: build/nuts.md
+          - 1. Bottom frame: build/01-bottom-frame.md
+          - 2. Bed: build/02-bed.md
+          - 3. Legs and power box: build/03-legs-and-power-box.md
+          - 4. Electronics tray: build/04-electronics-tray.md
+          - 5. Top back rail: build/05-back-rail.md
+          - 6. Motors and pulleys: build/06-motors-and-pulleys.md
+          - 7. Gantry frame: build/07-gantry-frame.md
+          - 8. Join the two frames: build/08-join.md
+          - 9. Idlers and squaring: build/09-idlers.md
+          - 10. Tool carriage: build/10-tool-carriage.md
+          - 11. Belts: build/11-belts.md
+          - 12. Tool head: build/12-tool-head.md
+          - 13. Wiring: build/13-wiring.md
+          - 14. First power-up: build/14-first-power-up.md
   - Help:
       - Troubleshooting: troubleshooting.md
       - Getting support: support.md

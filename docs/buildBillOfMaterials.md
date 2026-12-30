@@ -96,9 +96,10 @@ Buy links are given where there is a specific product page. Where a part says *A
 
 | Part | Size / spec | Qty | Used in | Where to buy |
 |---|---|---|---|---|
-| Countersunk screw † | M3 x 5, self colour, hex socket | 6 | Y gantry end (2), carriage energy chain (2), belt clamps (2) | [Allfix](https://allfix.co.uk/m3-x-5-socket-countersunk-steel-self-colour-sck0scm030x0005.html) |
-| Countersunk screw | M3 x 6, self colour, hex socket | 17 | Electronics cover (3), gantry ends (6), tool head carriage (4), belt clamp (2), tensioner (2) | [Allfix](https://allfix.co.uk/m3-x-6-socket-countersunk-steel-self-colour-sck0scm030x0006.html) |
-| Countersunk screw | M3 x 8, self colour, hex socket | 15 | Y motor (2), Y homing arm (2), gantry clamps (2), energy chain mount (1), NEMA 14 (4), tool head plate (4) | [Allfix](https://allfix.co.uk/m3-x-8-socket-countersunk-steel-self-colour-sck0scm030x0008.html) |
+| Countersunk screw † | M3 x 5, self colour, hex socket | 8 | Right gantry end, two energy chain ends (4), carriage energy chain end (2), belt clamps (2) | [Allfix](https://allfix.co.uk/m3-x-5-socket-countersunk-steel-self-colour-sck0scm030x0005.html) |
+| Countersunk screw | M3 x 6, self colour, hex socket | 7 | Electronics cover (3), belt clamp (2), tensioner (2) | [Allfix](https://allfix.co.uk/m3-x-6-socket-countersunk-steel-self-colour-sck0scm030x0006.html) |
+| Countersunk screw | M3 x 8, self colour, hex socket | 23 | Gantry ends (6), tool head carriage (4), Y motor (2), gantry clamps (2), energy chain mount (1), NEMA 14 (4), tool head plate (4) | [Allfix](https://allfix.co.uk/m3-x-8-socket-countersunk-steel-self-colour-sck0scm030x0008.html) |
+| Countersunk screw † | M3 x 10, self colour, hex socket. Not 12 mm: the thread in the rail block is only about 3 mm deep | 2 | Y homing arm | To confirm |
 | Countersunk screw † | M3 x 16, self colour, hex socket | 5 | X motor mount (2), pen clip assembly (3) | [Allfix](https://allfix.co.uk/m3-x-16-socket-countersunk-steel-self-colour-sck0scm030x0016.html) |
 | Countersunk screw | M3 x 30, self colour, hex socket | 4 | X and Y motor mounts (2 each) | [Allfix](https://allfix.co.uk/m3-x-30-socket-countersunk-steel-self-colour-sck0scm030x0030.html) |
 | Button head screw | M3 x 6, self colour, hex socket | 6 | Controller board (2), Y endstop (2), X endstop (2) | [Allfix](https://allfix.co.uk/m3-x-6-socket-button-head-steel-self-colour-sbn0scm030x0006.html) |
@@ -113,7 +114,8 @@ Buy links are given where there is a specific product page. Where a part says *A
 
 | Part | Size / spec | Qty | Used in | Where to buy |
 |---|---|---|---|---|
-| Countersunk screw | M5 x 8, self colour, hex socket | 33 | Metal bed (8), X/Y motors (6), idler ends (8), gantry top plates (4), chain supports (4), power switch (2), Y endstop mount (1) | [Allfix](https://allfix.co.uk/m5-x-8-socket-countersunk-steel-self-colour-sck0scm050x0008.html) |
+| Countersunk screw | M5 x 8, self colour, hex socket | 32 | Metal bed (8), X/Y motors (6), idler ends (8), gantry top plates (4), chain supports (4), power box (1), Y endstop mount (1) | [Allfix](https://allfix.co.uk/m5-x-8-socket-countersunk-steel-self-colour-sck0scm050x0008.html) |
+| Countersunk screw | M5 x 12, self colour, hex socket | 1 | Power box back | To confirm |
 | Countersunk screw | M5 x 20, self colour, hex socket | 6 | Gantry ends (4), idler axles (2) | [Allfix](https://allfix.co.uk/m5-x-20-socket-countersunk-steel-self-colour-sck0scm050x0020.html) |
 | Button head screw | M5 x 12, self colour, hex socket | 22 | Frame – corner cubes | [Allfix](https://allfix.co.uk/m5-x-12-socket-button-head-steel-self-colour-sbn0scm050x0012.html) |
 | Button head screw | M5 x 8, self colour, hex socket | 6 | L brackets (4), electronics mount (2) | [Allfix](https://allfix.co.uk/m5-x-8-socket-button-head-steel-self-colour-sbn0scm050x0008.html) |
@@ -197,7 +199,7 @@ You only buy these once, so they are not part of the per-machine parts list.
 | Hex keys | 1.5, 2, 2.5, 3 and 4 mm | Any supplier |
 | Soldering iron that takes Hakko-type tips | Used to fit the heat-set inserts, and for wiring | Any supplier |
 | Heat-set insert tip | Virtjoule tip for #4-40 / M3 inserts. It fits M3 only: the three M2 inserts on the pen-lift plate need a smaller tip † | [The Pi Hut](https://thepihut.com/products/heat-set-insert-for-soldering-irons-4-40-m3-inserts) |
-| M3 and M5 taps † | The M5 tap is only needed if your extrusion supplier does not tap the ends for you | [RS (Wera M5 tap)](https://uk.rs-online.com/web/p/threading-taps/2666568) |
+| M3 and M5 taps † | M3: the printed parts. M5: the two printed back idler parts, and every extrusion end if your supplier does not tap them for you | [RS (Wera M5 tap)](https://uk.rs-online.com/web/p/threading-taps/2666568) |
 | Crimping tool † | For JST PH and JST SM connectors. IWISS SN-2549 ratcheting crimper (0.08 to 1.0 mm²) | [Amazon UK](https://www.amazon.co.uk/IWISS-Crimping-0-08-1-0-Ratcheting-Connector/dp/B01N4L8QMW?th=1) |
 
 See [cables and wiring](buildCables.md) for how the leads are made.
