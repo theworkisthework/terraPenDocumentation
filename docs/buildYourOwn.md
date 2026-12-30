@@ -8,7 +8,34 @@ each part of the build is documented.
     The step-by-step build is here, but a first-time builder hasn't followed it all the
     way through yet. Where something is still being checked it says so.
 
-## What is here so far
+## Explore the 3D model
+
+<!--- cSpell:ignore SolidCraft CERN -->
+
+![The terraPen A2 model moving on all three axes: the gantry and tool carriage travel to each corner, then trace a circle](img/terraPenMotion.gif)
+
+!!! note "New: the whole machine in SolidCraft"
+    The A2 terraPen is now modelled in [SolidCraft](https://github.com/tangency-labs/solidcraft),
+    a free, open source CAD program. All three axes move, and the belts and energy chains
+    follow them. It includes the printed parts, frame, screws, electronics and wiring.
+
+| File | What it is |
+|---|---|
+| [Everything in one ZIP](https://github.com/theworkisthework/terraPen-mechanical-design-files/archive/refs/heads/main.zip) | The easiest way to get it. The model is in the `solidcraft` folder |
+| [Assembly file](https://github.com/theworkisthework/terraPen-mechanical-design-files/blob/main/solidcraft/TP-100%20terraPen%20A2%20assembly.sc) | The complete machine. It needs the `parts` and `bought` folders beside it to open properly |
+| [Printed parts and bed](https://github.com/theworkisthework/terraPen-mechanical-design-files/tree/main/solidcraft/parts) | One SolidCraft file for each terraPen part |
+| [Bought parts](https://github.com/theworkisthework/terraPen-mechanical-design-files/tree/main/solidcraft/bought) | Extrusions, rails, screws, motors, electronics, belts and leads |
+| [STEP files](https://github.com/theworkisthework/terraPen-mechanical-design-files/tree/main/solidcraft/step) | The same parts for any other CAD program |
+| [Drawings](https://github.com/theworkisthework/terraPen-mechanical-design-files/tree/main/solidcraft/drawings) | PDF drawings of the parts and the assembly |
+| [Assembly jigs](https://github.com/theworkisthework/terraPen-mechanical-design-files/tree/main/solidcraft/tools) | Printed jigs used in the assembly guide |
+
+To see it move, open the assembly and play the motion study called "Travel and circle".
+
+Some bought parts are simple outlines, and the drawings haven't been checked by hand. The
+[model's README](https://github.com/theworkisthework/terraPen-mechanical-design-files/blob/main/solidcraft/README.md) lists what is simplified or missing.
+The `solidcraft` folder is licensed under CERN-OHL-S v2, except the 12 mm aperture bung (TP-129).
+
+## Build guide pages
 
 | Page | What's in it |
 |---|---|
@@ -18,7 +45,7 @@ each part of the build is documented.
 
 ## Source files
 
-The 3D files and the spreadsheet version of the bill of materials are in the
+The print files (STL) and the spreadsheet version of the bill of materials are in the
 [mechanical design files](https://github.com/theworkisthework/terraPen-mechanical-design-files)
 repository. The electronics and software are listed on
 [Hardware and source files](hardware.md).
