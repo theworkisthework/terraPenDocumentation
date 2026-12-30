@@ -19,7 +19,7 @@ Two belts cross the machine at different heights. They are mirror images and nev
     | M3 × 8 countersunk | 2 | 2 mm | gantry tops |
     | M3 × 6 countersunk | 4 | 2 mm | belt clamp and tensioner |
     | M3 × 5 countersunk | 1 | 2 mm | belt clamp plate |
-    | Tensioner screws | 2 |  | size still to be confirmed † |
+    | M3 × 12 socket head, length to be confirmed † | 2 | 2.5 mm | tensioner |
 
 <figure markdown="span" class="tp-map">
 [![Nut map for the motor and gantry tops](../img/build/n11.jpg){ width="860" loading=lazy }](../img/build/n11.jpg)

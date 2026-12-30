@@ -40,7 +40,7 @@ Buy links are given where there is a specific product page. Where a part says *A
 
 | Part | Size / spec | Qty | Used in | Where to buy |
 |---|---|---|---|---|
-| GT2 timing belt, open † | 6 mm wide. About 4.2 m per machine | 4.2 m | X and Y belts | [AliExpress, 5 m](https://www.aliexpress.com/item/10000401582873.html) |
+| GT2 timing belt, open † | 6 mm wide. About 5.4 m per machine, as two 2.7 m lengths. One 5 m length is not enough | 5.4 m | X and Y belts | [AliExpress, 5 m](https://www.aliexpress.com/item/10000401582873.html) |
 | GT2 pulley, toothed drive † | 20T, 5 mm bore, 6 mm belt. Sold as 10 | 2 | X motor, Y motor | [AliExpress, 10 pcs](https://www.aliexpress.com/item/1005010499786326.html) |
 | GT2 idler, smooth † | 20T, 5 mm bore, 6 mm belt, with bearing, no teeth. Sold as 4 | 4 | X/Y idlers, Y left/right, motor mounts | [AliExpress, 4 pcs](https://www.aliexpress.com/item/32726309946.html) |
 | GT2 idler, toothed † | 20T, 5 mm bore, 6 mm belt, with bearing. Sold as 10 | 8 | X/Y idlers, Y left/right, motor mounts | [AliExpress, 10 pcs](https://www.aliexpress.com/item/32726309946.html) |
@@ -105,6 +105,7 @@ Buy links are given where there is a specific product page. Where a part says *A
 | Button head screw | M3 x 6, self colour, hex socket | 6 | Controller board (2), Y endstop (2), X endstop (2) | [Allfix](https://allfix.co.uk/m3-x-6-socket-button-head-steel-self-colour-sbn0scm030x0006.html) |
 | Button head screw † | M3 x 8, self colour, hex socket. Z-axis add-on only: replaces one of the controller's M3 x 6 screws | 1 | Controller board (with Z add-on) | [Allfix](https://allfix.co.uk/m3-x-8-socket-button-head-steel-self-colour-sbn0scm030x0008.html) |
 | Button head screw | M3 x 16 (approx.), self colour, hex socket. The feet come without bolts; check the length when they arrive | 4 | Frame – feet | [Allfix](https://allfix.co.uk/m3-x-16-socket-button-head-steel-self-colour-sbn0scm030x0016.html) |
+| Socket head screw † | M3 x 12, self colour, hex socket. Length to be confirmed | 2 | Belt tensioner | To confirm |
 | Socket head screw | M3 x 8, self colour, hex socket | 14 | Y rails (8), gantry rail (4), pen-lift spring (2) | [Allfix](https://allfix.co.uk/m3-x-8-socket-head-capscrew-steel-self-colour-scp0scm030x0008.html) |
 | Nyloc nut | M3, A2-304 stainless steel, DIN 985 type T | 2 | Z tool head: pen-lift spring (1); rear of the pen holder, in the slot (1) | [Allfix](https://allfix.co.uk/m3-nyloc-nut-type-t-a2-304-stainless-steel-din-985-nunt2scm030.html) |
 | T-slot nut with spring ball, M3 † | KJN43719, 5 mm slot, 8 × 4.2 mm, zinc-plated steel | 17 | Feet (4), Y rails (8), gantry rail (4), energy chain mount (1) | [KJN Aluminium Profile](https://www.aluminium-profile.co.uk/t-slot-nut-5-st-m3-with-spring-ball-kjn43719/) |
@@ -126,7 +127,7 @@ Buy links are given where there is a specific product page. Where a part says *A
 | Part | Size / spec | Qty | Used in | Where to buy |
 |---|---|---|---|---|
 | NEMA 14 stepper motor, 14HS17-0504S | 35 × 35 × 42 mm, 1.8°, 0.5 A, 23 N·cm. 5 mm D-cut shaft. 4-wire lead, 300 mm | 1 | Pen lift | [StepperOnline UK](https://www.stepperonline.co.uk/nema-14-bipolar-1-8deg-23ncm-32-57oz-in-0-5a-35x35x42mm-4-wires-14hs17-0504s.html) |
-| GT2 timing belt, 6 mm (pen lift) | About 40 mm, cut from the spare belt left on the 5 m reel above | 0.04 m | Pen lift | [AliExpress, same reel](https://www.aliexpress.com/item/10000401582873.html) |
+| GT2 timing belt, 6 mm (pen lift) | About 40 mm, cut from the same belt as above | 0.04 m | Pen lift | [AliExpress, same reel](https://www.aliexpress.com/item/10000401582873.html) |
 | Z motor lead (through the energy chain) | 4 x single-core Alpha Wire 3049 BK001, 26 AWG tinned copper PVC, black; 2100 mm each | 1 | Z motor | Made from the hook-up wire |
 | Extension spring † | 5.2 mm diameter × 20.6 mm long | 1 | Stepper tool head (front of the plate, bottom left) | [eBay UK, 10 pcs](https://www.ebay.co.uk/itm/406338225404?var=676666549225) |
 | Stepper head fasteners † | To be listed | TBC | Plotter head | Any supplier |
